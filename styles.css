@@ -473,6 +473,16 @@ footer {
     box-shadow: 0 10px 30px rgba(10, 75, 72, 0.1);
 }
 
+/* Home page photo between "who I am" and "how I can help" (Nov 2026 photo shoot) */
+.home-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 2rem 0 2.4rem;
+    box-shadow: 0 10px 30px rgba(10, 75, 72, 0.12);
+}
+
 /* Visual Break (Big Images on pages) */
 .visual-break {
     margin: 3rem auto;
@@ -2349,6 +2359,7 @@ a.resource-card:hover {
 /* The trigger under the testimonials */
 .contact-cta {
     display: inline-block;
+    text-decoration: none;
     margin-top: 1rem;
     padding: 0.7rem 1.8rem;
     border: 0;
@@ -2738,4 +2749,16 @@ button.contact-inline-link {
     background: var(--wc-pink-ink);
     border-color: var(--wc-pink-ink);
     color: #fff;
+}
+
+/* Home hero: photo under the name and titles (Nov 2026 trial) */
+.hero-portrait {
+    display: block;
+    width: 380px;
+    max-width: 85%;
+    height: auto;
+    border-radius: 18px;
+    border: 5px solid #fff;
+    margin: 1.6rem auto 0.4rem;
+    box-shadow: 0 10px 30px rgba(10, 75, 72, 0.22);
 }
