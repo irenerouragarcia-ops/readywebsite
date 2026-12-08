@@ -10,7 +10,8 @@ const translations = {
             cta: "Book Discovery Call",
             tools_link: "FND Care Guide",
             stories_link: "Read more →",
-            free_cta: "Book a free consultation"
+            free_cta: "Book a free consultation",
+            taster_cta: "Book your taster session"
         },
         home: {
             quotes_title: "Testimonials",
@@ -41,11 +42,15 @@ const translations = {
             btn: "Book Discovery Call",
             // DRAFT COPY (Aug 2026 SEO pass) — Irene to reword; keep in step with sessions.html.
             faq_title: "Questions people often ask",
-            faq_html: "<h3>How long is a session?</h3><p>Every session is one hour. Prices for single sessions and for packs are listed above.</p><h3>What happens in a session?</h3><p>Sessions combine coaching, psychoeducation and hypnotherapy, depending on each person's symptoms and needs. During sessions we work with practical, sustainable tools drawn from CBT-informed and polyvagal-informed approaches and mindfulness. Pack sessions are weekly, and after each one you receive an email with a session summary, handouts and resources.</p><h3>What is the hypnotherapy part like?</h3><p>It is subconscious-focused work, very similar to relaxation. The scripts are personalised to what helps you feel calm, safe and supported. Session recordings are available for an extra £25.</p><h3>Do you run group sessions and courses?</h3><p>Yes, I run weekly and monthly group sessions as well as courses. You can join the groups and get the course material through <a href=\"https://www.patreon.com/cw/IreneRouraGarcia/membership\" target=\"_blank\" rel=\"noopener\" class=\"highlight-link\">my Patreon</a>.</p><h3>Can we work in Spanish, and how do we start?</h3><p>Yes, I work in English and in Spanish. The first step is a 15 minute call, where we talk about what is going on for you and I share with you how I can help you.</p>",
+            faq_html: "<h3>How long is a session?</h3><p>Every session is one hour. Prices for single sessions and for packs are listed above.</p><h3>What's the difference between the free call and the taster?</h3><p>The free call is 15 minutes to talk about what is going on for you and how I can help. The taster is a full one-hour session where we start working together, and you receive tools and resources afterwards. If you continue with a session pack within 14 days, your £50 taster comes off the price.</p><h3>What happens in a session?</h3><p>Sessions combine coaching, psychoeducation and hypnotherapy, depending on each person's symptoms and needs. During sessions we work with practical, sustainable tools drawn from CBT-informed and polyvagal-informed approaches and mindfulness. Pack sessions are weekly, and after each one you receive an email with a session summary, handouts and resources.</p><h3>What is the hypnotherapy part like?</h3><p>It is subconscious-focused work, very similar to relaxation. The scripts are personalised to what helps you feel calm, safe and supported. Session recordings are available for an extra £25.</p><h3>Do you run group sessions and courses?</h3><p>Yes, I run weekly and monthly group sessions as well as courses. You can join the groups and get the course material through <a href=\"https://www.patreon.com/cw/IreneRouraGarcia/membership\" target=\"_blank\" rel=\"noopener\" class=\"highlight-link\">my Patreon</a>.</p><h3>Can we work in Spanish, and how do we start?</h3><p>Yes, I work in English and in Spanish. The first step is a 15 minute call, where we talk about what is going on for you and I share with you how I can help you.</p>",
 
             sessions_footer_note: "*All sessions within the packages are weekly, one hour long and include follow-up emails with handouts and additional resources after each session.",
 
             opt1_title: "1:1 sessions and packages",
+            opt1_taster: "Taster session",
+            opt1_taster_desc: "A first full session to try working together, with practical tools and resources to explore and practise at home.",
+            opt1_taster_btn: "Book your taster",
+            opt1_taster_note: "If you decide to continue, your £50 comes off any session pack booked within 14 days.",
             opt1_item1: "1 hour session",
             opt1_group1_title: "Session packs",
             opt1_pack3: "3 session pack",
@@ -169,7 +174,8 @@ const translations = {
             cta: "Reservar Llamada de Descubrimiento",
             tools_link: "Guía de Cuidado TNF",
             stories_link: "Lee más →",
-            free_cta: "Reserva tu consulta gratuita"
+            free_cta: "Reserva tu consulta gratuita",
+            taster_cta: "Reserva tu sesión de prueba"
         },
         home: {
             quotes_title: "Testimonios",
@@ -200,11 +206,15 @@ const translations = {
             btn: "Reservar Llamada",
             // BORRADOR (revision SEO agosto 2026) — Irene: ponlo en tus palabras.
             faq_title: "Preguntas frecuentes",
-            faq_html: "<h3>¿Cuánto dura una sesión?</h3><p>Todas las sesiones duran una hora. Los precios de las sesiones sueltas y de los packs están más arriba.</p><h3>¿Qué ocurre en una sesión?</h3><p>Las sesiones combinan coaching, psicoeducación e hipnoterapia, según los síntomas y las necesidades de cada persona. En ellas trabajamos con herramientas prácticas y sostenibles basadas en los principios de la TCC, en enfoques informados por la teoría polivagal y en mindfulness. Las sesiones de los packs son semanales, y después de cada una recibes un correo con un resumen de la sesión, material y recursos.</p><h3>¿Cómo es la parte de hipnoterapia?</h3><p>Es un trabajo enfocado en el subconsciente, muy parecido a una relajación. Los guiones se personalizan según lo que te ayuda a sentir calma, seguridad y apoyo. Las grabaciones de la sesión están disponibles por 25 £ adicionales.</p><h3>¿Facilitas sesiones de grupo y cursos?</h3><p>Sí, facilito sesiones de grupo semanales y mensuales, además de cursos. Puedes unirte a los grupos y acceder al material de los cursos a través de <a href=\"https://www.patreon.com/cw/IreneRouraGarcia/membership\" target=\"_blank\" rel=\"noopener\" class=\"highlight-link\">mi Patreon</a>.</p><h3>¿Podemos trabajar en español? ¿Cómo empezamos?</h3><p>Sí, trabajo en inglés y en español. El primer paso es una llamada de 15 minutos, en la que hablamos de lo que te está pasando y te cuento cómo puedo ayudarte.</p>",
+            faq_html: "<h3>¿Cuánto dura una sesión?</h3><p>Todas las sesiones duran una hora. Los precios de las sesiones sueltas y de los packs están más arriba.</p><h3>¿Qué diferencia hay entre la llamada gratuita y la sesión de prueba?</h3><p>La llamada gratuita dura 15 minutos: hablamos de lo que te está pasando y de cómo puedo ayudarte. La sesión de prueba es una sesión completa de una hora en la que empezamos a trabajar, y después recibes herramientas y recursos. Si continúas con un pack de sesiones en los 14 días siguientes, las £50 de la sesión de prueba se descuentan del precio.</p><h3>¿Qué ocurre en una sesión?</h3><p>Las sesiones combinan coaching, psicoeducación e hipnoterapia, según los síntomas y las necesidades de cada persona. En ellas trabajamos con herramientas prácticas y sostenibles basadas en los principios de la TCC, en enfoques informados por la teoría polivagal y en mindfulness. Las sesiones de los packs son semanales, y después de cada una recibes un correo con un resumen de la sesión, material y recursos.</p><h3>¿Cómo es la parte de hipnoterapia?</h3><p>Es un trabajo enfocado en el subconsciente, muy parecido a una relajación. Los guiones se personalizan según lo que te ayuda a sentir calma, seguridad y apoyo. Las grabaciones de la sesión están disponibles por 25 £ adicionales.</p><h3>¿Facilitas sesiones de grupo y cursos?</h3><p>Sí, facilito sesiones de grupo semanales y mensuales, además de cursos. Puedes unirte a los grupos y acceder al material de los cursos a través de <a href=\"https://www.patreon.com/cw/IreneRouraGarcia/membership\" target=\"_blank\" rel=\"noopener\" class=\"highlight-link\">mi Patreon</a>.</p><h3>¿Podemos trabajar en español? ¿Cómo empezamos?</h3><p>Sí, trabajo en inglés y en español. El primer paso es una llamada de 15 minutos, en la que hablamos de lo que te está pasando y te cuento cómo puedo ayudarte.</p>",
 
             sessions_footer_note: "*Todas las sesiones dentro de los paquetes son semanales, de una hora de duración e incluyen correos de seguimiento con folletos y recursos adicionales después de cada sesión.",
 
             opt1_title: "Sesiones 1:1 y packs",
+            opt1_taster: "Sesión de prueba",
+            opt1_taster_desc: "Una primera sesión completa para probar cómo trabajamos, con herramientas prácticas y recursos para explorar y practicar en casa.",
+            opt1_taster_btn: "Reserva tu sesión de prueba",
+            opt1_taster_note: "Si decides continuar, las £50 se descuentan de cualquier pack que reserves en los 14 días siguientes.",
             opt1_item1: "Sesión 1 hora",
             opt1_group1_title: "Packs de sesiones",
             q5: "Las sesiones individuales me apoyaron en todos los sentidos: me sentí comprendida y siempre recibí herramientas prácticas que me ayudaron.",

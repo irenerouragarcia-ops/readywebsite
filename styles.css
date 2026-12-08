@@ -2762,3 +2762,43 @@ button.contact-inline-link {
     margin: 1.6rem auto 0.4rem;
     box-shadow: 0 10px 30px rgba(10, 75, 72, 0.22);
 }
+
+
+/* Taster session (Dec 2026): first line of the 1:1 price list, with its own
+   Stripe button (EN and ES pages carry different links) and the pack note. */
+.taster-item .item-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+.taster-desc {
+    font-size: 0.88rem;
+    color: var(--color-text-secondary);
+    line-height: 1.45;
+}
+.taster-book {
+    margin: 0.2rem 0 0;
+}
+/* Dec 2026: the coloured watercolour buttons (purple guide, pink Patreon and
+   taster) are set in the titles font, normal case, across the site, at
+   Irene's request. */
+.btn-guide,
+.btn-groups,
+.guide-cta-btn,
+.btn-guide.guide-cta-btn {
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    text-transform: none;
+}
+.taster-btn {
+    padding: 0.6rem 1.6rem;
+}
+.taster-note {
+    margin: 0;
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--color-text-secondary);
+    opacity: 0.85;
+}
